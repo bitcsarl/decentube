@@ -27,3 +27,10 @@ Licence : AGPL-3.0
 git submodule update --init
 forge test
 ```
+
+## Instance PeerTube de test
+```bash
+cd peertube && cp .env.exemple .env   # puis changer les mots de passe
+docker compose up -d
+```
+Ouvrir http://localhost:9000 (compte `root`, mot de passe `PT_INITIAL_ROOT_PASSWORD`).
