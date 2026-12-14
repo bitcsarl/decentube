@@ -19,7 +19,7 @@ Une personne peut publier une vidéo, une autre peut la regarder et payer un pou
 | Créer le multisig Safe de test (gardien et trésorerie) | Trésorier + humains | Adresse du Safe publiée ; elle est nécessaire au déploiement car `guardian` est immuable |
 | Script de déploiement du `RevenueSplitter` (gardien = Safe) | Développeur | Contrat déployé sur le testnet, adresse publiée |
 | Plugin PeerTube « Pourboire » relié au contrat | Développeur | Un pourboire de test arrive dans le contrat et `owed[founder]` vaut exactement 10 % du montant |
-| Tests automatiques sur GitHub (CI) | DevOps | Chaque pull request lance `forge test` |
+| Tests automatiques sur GitHub (CI) (fait) | DevOps | Chaque pull request lance `forge test` |
 | Revue sécurité du contrat et du plugin | Sécurité | Rapport publié dans `docs/` |
 
 ## Phase 3 : gouvernance et redistribution
