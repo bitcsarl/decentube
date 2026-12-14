@@ -21,3 +21,9 @@ export ANTHROPIC_API_KEY=...
 python orchestrator/main.py "Forker PeerTube et intégrer le contrat de répartition"
 ```
 Licence : AGPL-3.0
+
+## Tests du contrat
+```bash
+git submodule update --init
+forge test
+```
